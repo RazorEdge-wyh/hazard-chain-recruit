@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f3">
+  <title>高海拔灾害链研究组 · 成员招募</title>
+  <meta name="description" content="多模态视觉语言模型在高海拔灾害链阶段判识中的可信边界研究，招募项目成员。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23121212'/%3E%3Ctext x='32' y='43' font-size='30' font-family='sans-serif' font-weight='700' fill='%23f7f6f3' text-anchor='middle'%3E%E7%81%BE%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="返回顶部">
+        <span class="brand-name">灾害链研究组</span>
+        <span class="brand-sub">大创项目</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#about">关于项目</a>
+        <a href="#apply" class="nav-cta">报名 <span aria-hidden="true">→</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="container">
+        <p class="badge"><i></i>2027 年度大创项目 · 报名中</p>
+        <h1>高海拔灾害链<br><span class="dim">语义判识与推演预警</span></h1>
+        <p class="lead">
+          本项目研究多模态视觉语言模型在高海拔灾害链阶段判识中的可信边界。填完报名表后，报名信息会生成邮件内容，
+          复制并发送到负责人邮箱即可。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-dark" href="#apply">填写报名表</a>
+          <a class="btn btn-line" href="#about">了解项目</a>
+        </div>
+        <div class="hero-foot">
+          <span class="hero-foot-label">招募方向</span>
+          <ul class="tags">
+            <li>遥感与数据</li>
+            <li>三维重建</li>
+            <li>视觉算法</li>
+            <li>原型开发</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Project</span>
+          <h2>项目概览</h2>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <span class="num">01</span>
+            <h3>研究问题</h3>
+            <p>灾害链阶段缺少客观真值，模型判识在何种观测条件下失效，也缺少量化的说明。</p>
+          </article>
+          <article class="card">
+            <span class="num">02</span>
+            <h3>技术路径</h3>
+            <p>以闭集标注建立金标准，冻结多模态模型做结构化判识，用三维高斯泼溅生成受控样本，再以真实高海拔影像复测。</p>
+          </article>
+          <article class="card">
+            <span class="num">03</span>
+            <h3>预期产出</h3>
+            <p>标注金标准、三档可信边界表、判识与调用准则，以及可本地运行的模块原型。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-apply" id="apply">
+      <div class="container apply-layout">
+        <aside class="apply-aside">
+          <span class="eyebrow">Application</span>
+          <h2>报名表</h2>
+          <p class="section-desc">
+            带 <em>*</em> 的为必填项。提交后会生成报名邮件内容，复制并发送到
+            <strong>2160634966@qq.com</strong> 即完成报名。
+          </p>
+
+          <ul class="req-list">
+            <li>本校理工科专业</li>
+            <li>大二及以上优先</li>
+            <li>有理工科类项目经历或比赛经历者优先</li>
+          </ul>
+
+          <ol class="aside-steps">
+            <li><span>01</span>填写并生成报名信息</li>
+            <li><span>02</span>复制邮件内容</li>
+            <li><span>03</span>发送到报名邮箱</li>
+          </ol>
+
+          <div class="aside-note">
+            <span>报名邮箱</span>
+            <button type="button" class="mail-copy" id="copyEmail">2160634966@qq.com</button>
+          </div>
+        </aside>
+
+        <form class="apply-form" id="applyForm" novalidate>
+          <div class="grid">
+            <div class="field">
+              <label for="name">姓名 <em>*</em></label>
+              <input type="text" id="name" name="name" maxlength="20" autocomplete="name">
+              <p class="error" data-error-for="name"></p>
+            </div>
+
+            <div class="field">
+              <label for="school">学院 / 专业 <em>*</em></label>
+              <input type="text" id="school" name="school" maxlength="50">
+              <p class="error" data-error-for="school"></p>
+            </div>
+
+            <div class="field">
+              <label for="grade">年级 <em>*</em></label>
+              <div class="select-wrap">
+                <select id="grade" name="grade">
+                  <option value="">请选择年级</option>
+                  <option>大一</option>
+                  <option>大二</option>
+                  <option>大三</option>
+                  <option>大四</option>
+                  <option>硕士研究生</option>
+                  <option>博士研究生</option>
+                </select>
+                <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+              </div>
+              <p class="error" data-error-for="grade"></p>
+            </div>
+
+            <div class="field">
+              <label for="mbti">MBTI <span class="optional">选填</span></label>
+              <div class="select-wrap">
+                <select id="mbti" name="mbti">
+                  <option value="">选填</option>
+                  <optgroup label="分析家">
+                    <option>INTJ</option><option>INTP</option><option>ENTJ</option><option>ENTP</option>
+                  </optgroup>
+                  <optgroup label="外交家">
+                    <option>INFJ</option><option>INFP</option><option>ENFJ</option><option>ENFP</option>
+                  </optgroup>
+                  <optgroup label="守卫者">
+                    <option>ISTJ</option><option>ISFJ</option><option>ESTJ</option><option>ESFJ</option>
+                  </optgroup>
+                  <optgroup label="探险家">
+                    <option>ISTP</option><option>ISFP</option><option>ESTP</option><option>ESFP</option>
+                  </optgroup>
+                </select>
+                <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+              </div>
+              <p class="error" data-error-for="mbti"></p>
+            </div>
+
+            <div class="field field-full">
+              <label for="experience">项目经历 <em>*</em></label>
+              <textarea id="experience" name="experience" rows="5" maxlength="800"></textarea>
+              <div class="field-foot">
+                <p class="error" data-error-for="experience"></p>
+                <span class="counter" data-counter-for="experience">0 / 800</span>
+              </div>
+            </div>
+
+            <div class="field field-full">
+              <label for="awards">获奖情况 <span class="optional">选填</span></label>
+              <textarea id="awards" name="awards" rows="4" maxlength="500"></textarea>
+              <div class="field-foot">
+                <p class="error" data-error-for="awards"></p>
+                <span class="counter" data-counter-for="awards">0 / 500</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <p class="privacy">信息仅用于本次招新评估，不会公开或另作他用。</p>
+            <button type="submit" class="btn btn-dark btn-lg">
+              生成报名信息
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>灾害链研究组</strong>
+        <span>大学生创新创业训练计划项目组</span>
+      </div>
+      <div class="footer-links">
+        <span>报名邮箱 · 2160634966@qq.com</span>
+        <a href="dark.html">暗色版 →</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal" id="resultModal" hidden>
+    <div class="modal-overlay" data-close></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalClose" aria-label="关闭">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <h3 id="modalTitle">报名信息已生成</h3>
+      <p class="modal-desc">复制以下内容，发送到 2160634966@qq.com 即完成报名。</p>
+
+      <ol class="steps">
+        <li><span>1</span>点击「复制报名信息」</li>
+        <li><span>2</span>点击「打开邮箱写信」，收件人已填好</li>
+        <li><span>3</span>粘贴内容并发送</li>
+      </ol>
+
+      <pre class="result-text" id="resultText"></pre>
+
+      <div class="modal-actions">
+        <button type="button" class="btn btn-dark" id="btnCopy">复制报名信息</button>
+        <a class="btn btn-line" id="btnMail" href="#">打开邮箱写信</a>
+        <button type="button" class="btn btn-line" id="btnDownload">下载 txt</button>
+      </div>
+      <p class="modal-note">邮件标题已自动填写，发送前请确认内容完整。</p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
