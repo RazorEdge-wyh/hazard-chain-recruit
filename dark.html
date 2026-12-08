@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0c">
+  <title>高海拔灾害链研究组 · 成员招募</title>
+  <meta name="description" content="多模态视觉语言模型在高海拔灾害链阶段判识中的可信边界研究，招募遥感、算法与原型开发成员。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f2f1ee'/%3E%3Ctext x='32' y='43' font-size='30' font-family='sans-serif' font-weight='700' fill='%230b0b0c' text-anchor='middle'%3E%E7%81%BE%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/dark.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="返回顶部">
+        <span class="brand-name">灾害链研究组</span>
+        <span class="brand-sub">大创项目</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#background">项目背景</a>
+        <a href="#research">研究内容</a>
+        <a href="#roles">招募方向</a>
+        <a href="#apply" class="nav-cta">报名 <span aria-hidden="true">→</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="container">
+        <p class="badge"><i></i>2027 年度大创项目 · 成员招募中</p>
+        <h1>高海拔灾害链<br><span class="dim">语义判识与推演预警</span></h1>
+        <p class="lead">
+          本项目研究多模态视觉语言模型在高海拔灾害链阶段判识中的可信边界。以吉隆 2026 年 8 月 26 日冰岩崩—泥石流事件为参照，
+          通过闭集标注、受控实验与真实影像检验，形成可操作的判识准则与模块原型。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#apply">填写报名表</a>
+          <a class="btn btn-line" href="#research">了解研究内容</a>
+        </div>
+
+        <p class="project-title">
+          <span>项目全称</span>
+          基于多模态视觉语言模型与无人机的高海拔灾害链识别推演与预警方法研究
+        </p>
+
+        <div class="hero-meta">
+          <div><span>项目类型</span><strong>大学生创新创业训练计划</strong></div>
+          <div><span>申报学院</span><strong>建筑与设计学院</strong></div>
+          <div><span>团队规模</span><strong>2 — 5 人</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="background">
+      <div class="container split">
+        <aside class="split-aside">
+          <span class="eyebrow">Background</span>
+          <h2>研究问题<br>阶段判识的可信边界</h2>
+        </aside>
+        <div class="split-body">
+          <p>
+            2026 年 8 月 26 日，西藏吉隆跨境区域发生冰岩崩—泥石流灾害链。海拔约 5200 m 的高位冰岩崩跨越约 3400 m 落差，
+            沿约 22 km 深切沟谷下泄，在约 4000 m 处与河水、泥沙混合转为泥石流，约 7 分钟后抵达口岸。
+            中科院团队已完成事件的物理过程重建，源区失稳前兆的影像判识与灾害链整体的风险评估仍缺少量化依据。
+          </p>
+          <p>
+            现有视觉模型多用于静态滑坡体分割，难以给出物质类型与链式阶段，也难以说明判识在何种观测条件下失效。
+            本项目不重建物理过程，而以<strong>语义判识的可信边界</strong>为研究对象：建立 6 类物质、5 类阶段的闭集标注体系与专家金标准；
+            以冻结的 Qwen2.5-VL-7B 输出结构化判识与校准置信度；用三维高斯泼溅数字孪生生成条件已知的受控样本，对失效做分解归因；
+            最后以吉隆公开影像、监控视频与 DEM 完成外部效度检验。
+          </p>
+          <ul class="facts">
+            <li><strong>5200 m</strong><span>高位冰岩崩源区海拔</span></li>
+            <li><strong>3400 m</strong><span>沿沟谷总落差</span></li>
+            <li><strong>22 km</strong><span>物质运移距离</span></li>
+            <li><strong>7 min</strong><span>抵达口岸用时</span></li>
+          </ul>
+          <p class="footnote">
+            说明：项目所称预警，指事件发生后数十分钟至数小时的风险分级与决策支持，不包含实时报警。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-research" id="research">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Research</span>
+          <h2>研究内容</h2>
+          <p class="section-desc">按标注、判识、归因、检验四个环节推进，每个环节的结论都对应可复核的数据与指标。</p>
+        </div>
+        <div class="research-grid">
+          <article class="research-item">
+            <span class="num">01</span>
+            <h3>标注体系与金标准</h3>
+            <p>将判识任务约束为 6 类物质与 5 类阶段，编制标注手册，由不少于 3 位地学或测绘背景专家独立盲评，Kappa 达到 0.6 的样本进入金标准集。</p>
+          </article>
+          <article class="research-item">
+            <span class="num">02</span>
+            <h3>结构化判识与校准</h3>
+            <p>冻结 Qwen2.5-VL-7B，固定提示模板，输出闭集类别与类别概率，以 ECE、Brier 分数检验置信度校准质量。</p>
+          </article>
+          <article class="research-item">
+            <span class="num">03</span>
+            <h3>数字孪生与失效归因</h3>
+            <p>无人机环绕采集并重建 2–4 处场景的三维高斯泼溅孪生，渲染不少于 200 组观测条件已知的样本，对失效因素做多因素归因。</p>
+          </article>
+          <article class="research-item">
+            <span class="num">04</span>
+            <h3>外部效度与可信边界</h3>
+            <p>以吉隆公开卫星影像、监控视频与 DEM 复测，按判识一致率与校准误差划分三档可信边界，形成判识与调用准则。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="roles">
+      <div class="container split">
+        <aside class="split-aside">
+          <span class="eyebrow">Roles</span>
+          <h2>招募方向</h2>
+          <ul class="req-list">
+            <li>本校理工科专业</li>
+            <li>大二及以上优先</li>
+            <li>有理工科类项目经历或比赛经历者优先</li>
+          </ul>
+          <p class="section-desc">各方向工作互相衔接，具体分工在加入后按时间投入确定。</p>
+        </aside>
+        <div class="split-body">
+          <ul class="roles">
+            <li>
+              <div class="role-head"><h3>遥感与数据处理</h3><span>方向 A</span></div>
+              <p>影像获取与配准、DEM 与多光谱处理、数据台账与标注组织。面向遥感科学与技术、测绘工程、地理信息科学等专业。</p>
+            </li>
+            <li>
+              <div class="role-head"><h3>三维重建与视觉算法</h3><span>方向 B</span></div>
+              <p>无人机航线与采集、三维高斯泼溅重建、模型推理与指标评测。面向计算机科学与技术、软件工程、人工智能、数据科学等专业。</p>
+            </li>
+            <li>
+              <div class="role-head"><h3>原型与信息表达</h3><span>方向 C</span></div>
+              <p>判识模块原型开发、风险信息组织与界面设计。面向建筑学、工业设计、数字媒体技术等专业。</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-apply" id="apply">
+      <div class="container apply-layout">
+        <aside class="apply-aside">
+          <span class="eyebrow">Application</span>
+          <h2>报名表</h2>
+          <p class="section-desc">
+            填完信息后点击「一键发送邮件」，系统会打开你的邮箱，收件人与报名内容已自动填好，确认后发送即可。
+          </p>
+
+          <ol class="aside-steps">
+            <li><span>01</span>填写报名信息</li>
+            <li><span>02</span>点击一键发送邮件</li>
+            <li><span>03</span>在邮箱中确认并发送</li>
+          </ol>
+
+          <div class="aside-note">
+            <span>报名邮箱</span>
+            <button type="button" class="mail-copy" id="copyEmail">2160634966@qq.com</button>
+          </div>
+        </aside>
+
+        <form class="apply-form" id="applyForm" novalidate>
+          <div class="grid">
+            <div class="field">
+              <label for="name">姓名 <em>*</em></label>
+              <input type="text" id="name" name="name" maxlength="20" autocomplete="name">
+              <p class="error" data-error-for="name"></p>
+            </div>
+
+            <div class="field">
+              <label for="school">学院 / 专业 <em>*</em></label>
+              <input type="text" id="school" name="school" maxlength="50">
+              <p class="error" data-error-for="school"></p>
+            </div>
+
+            <div class="field">
+              <label for="grade">年级 <em>*</em></label>
+              <div class="select-wrap">
+                <select id="grade" name="grade">
+                  <option value="">请选择年级</option>
+                  <option>大一</option>
+                  <option>大二</option>
+                  <option>大三</option>
+                  <option>大四</option>
+                  <option>硕士研究生</option>
+                  <option>博士研究生</option>
+                </select>
+                <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+              </div>
+              <p class="error" data-error-for="grade"></p>
+            </div>
+
+            <div class="field">
+              <label for="mbti">MBTI <span class="optional">选填</span></label>
+              <div class="select-wrap">
+                <select id="mbti" name="mbti">
+                  <option value="">选填</option>
+                  <optgroup label="分析家">
+                    <option>INTJ</option><option>INTP</option><option>ENTJ</option><option>ENTP</option>
+                  </optgroup>
+                  <optgroup label="外交家">
+                    <option>INFJ</option><option>INFP</option><option>ENFJ</option><option>ENFP</option>
+                  </optgroup>
+                  <optgroup label="守卫者">
+                    <option>ISTJ</option><option>ISFJ</option><option>ESTJ</option><option>ESFJ</option>
+                  </optgroup>
+                  <optgroup label="探险家">
+                    <option>ISTP</option><option>ISFP</option><option>ESTP</option><option>ESFP</option>
+                  </optgroup>
+                </select>
+                <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+              </div>
+              <p class="error" data-error-for="mbti"></p>
+            </div>
+
+            <div class="field field-full">
+              <label for="experience">项目经历 <em>*</em></label>
+              <textarea id="experience" name="experience" rows="5" maxlength="800"></textarea>
+              <div class="field-foot">
+                <p class="error" data-error-for="experience"></p>
+                <span class="counter" data-counter-for="experience">0 / 800</span>
+              </div>
+            </div>
+
+            <div class="field field-full">
+              <label for="awards">获奖情况 <span class="optional">选填</span></label>
+              <textarea id="awards" name="awards" rows="4" maxlength="500"></textarea>
+              <div class="field-foot">
+                <p class="error" data-error-for="awards"></p>
+                <span class="counter" data-counter-for="awards">0 / 500</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <p class="privacy">信息仅用于本次招新评估，不会公开或另作他用。</p>
+            <div class="submit-group">
+              <button type="button" class="btn btn-line" id="btnCopy">复制报名信息</button>
+              <button type="submit" class="btn btn-solid btn-lg">
+                一键发送邮件
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+              </button>
+            </div>
+          </div>
+          <p class="form-hint" id="formHint">点击发送后若浏览器没有弹出邮箱，请点击「复制报名信息」后手动发送到 2160634966@qq.com。</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>灾害链研究组</strong>
+        <span>大学生创新创业训练计划项目组</span>
+      </div>
+      <div class="footer-links">
+        <span>报名邮箱 · 2160634966@qq.com</span>
+        <a href="index.html">浅色版 →</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/dark.js"></script>
+</body>
+</html>
