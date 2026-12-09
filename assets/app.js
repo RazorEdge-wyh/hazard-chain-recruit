@@ -10,7 +10,7 @@ const btnDownload = document.getElementById('btnDownload');
 const modalClose = document.getElementById('modalClose');
 const toastEl = document.getElementById('toast');
 
-const fields = ['name', 'school', 'grade', 'mbti', 'experience', 'awards']
+const fields = ['name', 'school', 'grade', 'mbti', 'contact', 'experience', 'awards']
   .map((id) => document.getElementById(id));
 
 let lastSubmission = null;
@@ -47,8 +47,9 @@ function collectData() {
     school: fields[1].value.trim(),
     grade: fields[2].value,
     mbti: fields[3].value,
-    experience: fields[4].value.trim(),
-    awards: fields[5].value.trim(),
+    contact: fields[4].value.trim(),
+    experience: fields[5].value.trim(),
+    awards: fields[6].value.trim(),
   };
 }
 
@@ -62,6 +63,11 @@ function validate() {
     { field: fields[2], valid: data.grade.length > 0, message: '请选择年级' },
     {
       field: fields[4],
+      valid: data.contact.length > 0,
+      message: '请填写联系方式（手机号、微信号或邮箱）',
+    },
+    {
+      field: fields[5],
       valid: data.experience.length >= 5,
       message: data.experience.length === 0 ? '请填写项目经历' : '再多写几个字吧（至少 5 个字）',
     },
@@ -92,6 +98,7 @@ function buildReport(data) {
     `学院 / 专业：${data.school}`,
     `年级：${data.grade}`,
     `MBTI：${data.mbti || '未填写'}`,
+    `联系方式：${data.contact}`,
     '',
     '项目经历：',
     data.experience,
